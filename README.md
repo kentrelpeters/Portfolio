@@ -26,6 +26,22 @@ An educational sample company website with home, about, team, and contact sectio
 - **Current limitation:** The contact form displays an alert; it does not send or store messages. Company details and team profiles are sample content.
 - **Try it:** Follow the project's [local setup instructions](https://github.com/kentrelpeters/Collab-deployment#run-locally).
 
+## Campus Lost and Found Project 
+
+### Campus Lost and Found Application
+
+My final project is a Campus Lost and Found application that helps college students report lost belongings and find items that others have turned in. The application provides a centralized location for students to search for missing items instead of relying on social media or word of mouth.
+
+This project connects to my unique skill stack, which includes computer science, accounting, manufacturing experience, and problem-solving. My experience working in manufacturing at Ashley Furniture has helped me understand the importance of organization, efficiency, teamwork, and attention to detail. My computer science education allows me to apply these skills to developing software that solves everyday problems.
+
+Throughout this project, I gained experience using Docker, GitHub Actions, Google Cloud Platform, AI-assisted development, and automated testing. I also learned how to troubleshoot deployment issues and successfully publish an application online.
+
+This project demonstrates my ability to combine technical knowledge with practical workplace experience. It also shows my interest in developing software that improves efficiency and makes everyday tasks easier for users. These skills will help me prepare for a future career as a software engineer.
+
+**Live Application:** https://campus-lost-found-140340177725.us-central1.run.app/
+
+**GitHub Repository:** https://github.com/kentrelp/campus-lost-found
+
 ## Development goals
 
 I'm building confidence with front-end and back-end development, practicing Git workflows, and improving project documentation so other people can understand and run my work.
