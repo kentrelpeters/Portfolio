@@ -66,3 +66,67 @@ These four commits span the profile, portfolio, and project repositories. Check 
 ## More about me
 
 Visit my [GitHub profile](https://github.com/kentrelpeters).
+
+# Kentrel Peters
+Aspiring Software Engineer
+
+662-308-3501 | Kpwave362@gmail.com
+
+GitHub: https://github.com/kentrelpeters
+
+### Professional Summary
+
+Computer Science student with a minor in Accounting and professional experience in manufacturing. Interested in software development, cloud computing, and using technology to solve real-world problems. Seeking a software engineering internship to expand my technical skills and gain professional development experience.
+
+### Education
+
+**Blue Mountain Christian University**
+
+Bachelor's Degree in Computer Science
+
+Minor: Accounting
+
+Expected Graduation: May 2028
+
+### Technical Skills
+
+- Python, SQL, HTML, CSS, and JavaScript
+- Git and GitHub
+- Docker and containerization
+- Google Cloud Platform and Cloud Run
+- GitHub Actions and CI/CD
+- SQLite and database management
+- API integration and web scraping
+- AI-assisted development
+
+### Professional Experience
+
+**Ashley Furniture — Manufacturing**
+
+- Work in a team-oriented manufacturing environment.
+- Follow production, quality, and safety procedures.
+- Apply problem-solving, time management, and organizational skills.
+- Demonstrate reliability, teamwork, and attention to detail.
+
+### Projects
+
+**Campus Lost and Found Application**
+
+Developed and deployed a campus lost-and-found web application using Docker, GitHub Actions, automated testing, and Google Cloud Run.
+
+[Live Application](https://campus-lost-found-140340177725.us-central1.run.app/) | [Source Code](https://github.com/kentrelp/campus-lost-found)
+
+**Recipe Sharing Application**
+
+Containerized and deployed a full-stack recipe sharing application using Docker and Google Cloud Run.
+
+[Live Application](https://recipe-frontend-140340177725.us-central1.run.app/)
+
+### Professional Skills
+
+- Problem-solving
+- Teamwork
+- Communication
+- Time management
+- Adaptability
+- Attention to detail
